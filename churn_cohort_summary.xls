@@ -1,0 +1,7 @@
+Tenure_Group,Total_Customers,Churned,Retained,Churn_Rate_%,Retention_Rate_%
+0-12 months,2175,1037,1138,47.7,52.3
+13-24 months,1024,294,730,28.7,71.3
+25-36 months,832,180,652,21.6,78.4
+37-48 months,762,145,617,19.0,81.0
+49-60 months,832,120,712,14.4,85.6
+61-72 months,1407,93,1314,6.6,93.4
