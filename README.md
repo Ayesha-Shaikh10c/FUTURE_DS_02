@@ -61,7 +61,7 @@ Key questions answered:
 - Overall churn rate is **26.5%** — roughly 1 in 4 customers leave
 - **Month-to-month** contract customers churn the most (~43%)
 - **Fiber Optic** internet users have the highest churn rate
-- Customers who churn stay only **~18 months** on average vs **~38 months** for retained customers
+- Customers who churn remain active for only **~18 months** on average vs **~38 months** for retained customers
 - **Electronic check** payment method is linked to the highest churn
 - **Senior citizens** churn at a significantly higher rate
 
@@ -74,6 +74,48 @@ Key questions answered:
 3. Launch a retention campaign targeting customers in their first 12 months
 4. Offer loyalty rewards for customers beyond 24 months
 5. Create special plans for senior citizens to reduce their churn rate
+
+---
+
+# 📷 Dashboard Preview
+
+## 📊 Overall Churn Rate
+![Churn Rate](chart_churn_rate.png)
+
+---
+
+## 📑 Churn by Contract Type
+![Contract Churn](chart_churn_contract.png)
+
+---
+
+## ⏳ Customer Tenure Analysis
+![Tenure Analysis](chart_churn_tenure.png)
+
+---
+
+## 🌐 Internet Service vs Churn
+![Internet Service](chart_churn_internet.png)
+
+---
+
+## 💳 Payment Method Analysis
+![Payment Method](chart_churn_payment.png)
+
+---
+
+## 💰 Monthly Charges vs Churn
+![Charges vs Churn](chart_charges_churn.png)
+
+---
+
+## 👥 Senior Citizen Churn Analysis
+![Senior Citizen Churn](chart_churn_senior.png)
+
+---
+
+## 📈 Cohort Retention Analysis
+![Cohort Analysis](chart_cohort.png)
 
 ---
 
